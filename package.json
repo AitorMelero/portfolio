@@ -29,5 +29,6 @@
     "eslint-plugin-promise": "6.1.1",
     "eslint-plugin-react": "7.34.1",
     "typescript": "5.4.3"
-  }
+  },
+  "packageManager": "pnpm@11.0.0"
 }
