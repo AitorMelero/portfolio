@@ -41,25 +41,25 @@
 ### Instalar dependencias:
 
 ```bash
-npm install
+pnpm install
 ```
 
 ### Ejecutar la web en modo desarrollador:
 
 ```bash
-npm run dev
+pnpm run dev
 ```
 
 ### Ejecutar la web en modo desarrollador en una red local:
 
 ```bash
-npm run dev -- --host
+pnpm run dev -- --host
 ```
 
 ### Creación de ejecutable
 
 ```bash
-npm run build
+pnpm run build
 ```
 
 ## Agradecimiento
