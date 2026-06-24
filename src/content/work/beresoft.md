@@ -7,10 +7,11 @@ dateEnd: "09/01/2023"
 
 Entre mis responsabilidades se encontraban:
 
-- Desarrollar funcionalidades para aplicaciones web con React.
-- Planificar estrategias para garantizar la calidad de los productos software implementados.
-- Desarrollar funcionalidades para aplicaciones web con Django.
-- Desarrollar funcionalidades para aplicaciones móviles con React Native.
+- El desarrollo de funcionalidades frontend con React en aplicaciones web de producción.
+- La implementación de soluciones backend con Django.
+- El desarrollo de aplicaciones móviles con React Native.
+- La participación en la definición de estrategias de calidad de software (testing, estructura, mantenibilidad).
+- La colaboración con equipos multidisciplinares y comunicación con stakeholders.
 
 Aprendí lo siguiente:
 
